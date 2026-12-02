@@ -1,0 +1,194 @@
+
+\documentclass[11pt,a4paper]{article}
+
+% ------------------------------------------------
+% PAQUETES
+% ------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage[left=2cm,right=2cm,top=2.1cm,bottom=2cm]{geometry}
+\usepackage{array,longtable,tabularx}
+\usepackage[table]{xcolor}
+\usepackage{helvet}
+\usepackage{titlesec,fancyhdr}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+% ------------------------------------------------
+% COLORES INSTITUCIONALES
+% ------------------------------------------------
+\definecolor{uteqgreen}{HTML}{006633}
+\definecolor{uteqgold}{HTML}{C99B00}
+\definecolor{azulAcademico}{HTML}{24618F}
+\definecolor{fondoSuave}{HTML}{EEEEEE}
+
+% ------------------------------------------------
+% ENCABEZADO Y PIE DE PAGINA
+% ------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[L]{\footnotesize UTEQ $\cdot$ Ingeniería de Requerimientos (ISR-401)}
+\fancyhead[R]{\footnotesize GA-EXP-02 $\cdot$ SPA 2026--2027}
+
+\fancyfoot[L]{\footnotesize 4.\textsuperscript{o} Software A}
+\fancyfoot[R]{\footnotesize Página \thepage\ de \pageref{LastPage}}
+
+\setlength{\headheight}{14pt}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% ------------------------------------------------
+% FORMATO DE TITULOS
+% ------------------------------------------------
+\titleformat{\section}
+{\large\bfseries\color{uteqgreen}}
+{\color{black}\thesection.}{0.7em}{}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+
+% ------------------------------------------------
+% FORMATO DE TABLAS
+% ------------------------------------------------
+\newcommand{\thcell}[1]{%
+	\parbox[c][0.8cm][c]{\linewidth}{\centering\color{white}\bfseries #1}%
+}
+
+\renewcommand{\arraystretch}{1.35}
+
+% ------------------------------------------------
+% DOCUMENTO
+% ------------------------------------------------
+\begin{document}
+	
+	% ------------------------------------------------
+	% PORTADA
+	% ------------------------------------------------
+	\begin{center}
+		
+		\includegraphics[width=\linewidth]{../imagenes/uteq.png}\\[10pt]
+		
+		{\small Facultad de Ciencias de la Computación
+			\textcolor{uteqgold}{\enspace\textbullet\enspace}
+			Carrera de Software}\\[10pt]
+		
+		{\Large\bfseries\color{uteqgreen}
+			INFORME DE EVALUACIÓN DE PARES}\\[5pt]
+		
+		{\large\bfseries\color{azulAcademico}
+			ACTIVIDAD FORMATIVA}\\[5pt]
+		
+		{\large\bfseries GA-EXP-02}\\[10pt]
+		
+		{\large\bfseries
+			Equipo evaluado: \rule{5cm}{0.4pt}}
+		
+	\end{center}
+	
+	{\color{uteqgold}\rule{\linewidth}{1.2pt}}
+	
+	% ------------------------------------------------
+	\section{S1. Identificación}
+	
+	\begin{tabularx}{\linewidth}{|>{\bfseries}p{4cm}|X|}
+		\hline
+		\rowcolor{fondoSuave}
+		Evaluador & Saltos Tello Joseph Orlando \\ \hline
+		Equipo del evaluador & CES \\ \hline
+		Equipo evaluado & \\ \hline
+		Tema de exposición & \\ \hline
+		Actividad & GA-SUM-02 (EXP-1, S5) \\ \hline
+		Fecha & 1 de diciembre de 2026 \\ \hline
+	\end{tabularx}
+	
+	% ------------------------------------------------
+	\section{S2. Registro de indicadores}
+	
+	\begin{longtable}{|>{\centering\arraybackslash}p{0.9cm}|
+			>{\centering\arraybackslash}p{1.2cm}|
+			p{10.5cm}|}
+		\hline
+		\rowcolor{uteqgreen}
+		\thcell{Dim.} &
+		\thcell{Nivel} &
+		\thcell{Evidencia observable} \\ \hline
+		\endfirsthead
+		
+		\hline
+		\rowcolor{uteqgreen}
+		\thcell{Dim.} &
+		\thcell{Nivel} &
+		\thcell{Evidencia observable} \\ \hline
+		\endhead
+		
+		D1 & & \\[1.1cm] \hline
+		D2 & & \\[1.1cm] \hline
+		D3 & & \\[1.1cm] \hline
+		D4 & & \\[1.1cm] \hline
+		D5 & & \\[1.1cm] \hline
+		D6 & & \\[1.1cm] \hline
+		
+	\end{longtable}
+	
+	% ------------------------------------------------
+	\section{S3. Nota sugerida}
+	
+	\textbf{Fórmula de cálculo:}
+	
+	\[
+	N=\frac{10D1+20D2+15D3+20D4+25D5+10D6}{40}
+	\]
+	
+	\textbf{Sustitución de los niveles:}
+	
+	\[
+	N=\frac{10(\quad)+20(\quad)+15(\quad)+20(\quad)+25(\quad)+10(\quad)}{40}
+	\]
+	
+	\[
+	\boxed{N=\qquad/10}
+	\]
+	
+	\begin{center}
+		\begin{tabular}{|p{4cm}|p{3cm}|p{3cm}|}
+			\hline
+			\rowcolor{uteqgreen}
+			\thcell{Equipo evaluado} &
+			\thcell{Puntaje} &
+			\thcell{Nota sugerida} \\ \hline
+			& & \\[0.5cm] \hline
+		\end{tabular}
+	\end{center}
+	
+	% ------------------------------------------------
+	\section{S4. Retroalimentación constructiva}
+	
+	\textbf{\color{uteqgreen}Punto fuerte}
+	
+	\vspace{2cm}
+	
+	\textbf{\color{azulAcademico}Aspecto por mejorar}
+	
+	\vspace{2cm}
+	
+	% ------------------------------------------------
+	\vfill
+	
+	{\color{uteqgold}\rule{\linewidth}{1.2pt}}
+	
+	\begin{center}
+		\footnotesize
+		\textbf{Evaluación individual de pares}
+		\\
+		Ingeniería de Requerimientos (ISR-401)
+		\\
+		Universidad Técnica Estatal de Quevedo
+	\end{center}
+	
+\end{document}
