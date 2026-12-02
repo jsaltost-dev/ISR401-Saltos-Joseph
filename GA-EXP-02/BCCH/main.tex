@@ -112,33 +112,45 @@
 \normalsize
 	
 	% ------------------------------------------------
-	\section{S2. Registro de indicadores}
 	
-	\begin{longtable}{|>{\centering\arraybackslash}p{0.9cm}|
-			>{\centering\arraybackslash}p{1.2cm}|
-			p{10.5cm}|}
+	\section{Registro de indicadores}
+	
+	\small
+	\renewcommand{\arraystretch}{1.08}
+	\setlength{\tabcolsep}{4pt}
+	
+	\begin{longtable}{|>{\centering\arraybackslash}p{0.65cm}|
+			>{\centering\arraybackslash}p{0.65cm}|
+			>{\centering\arraybackslash}p{0.75cm}|p{10.5cm}|}
 		\hline
 		\rowcolor{uteqgreen}
-		\thcell{Dim.} &
-		\thcell{Nivel} &
-		\thcell{Evidencia observable} \\ \hline
-		\endfirsthead
-		
+		\color{white}\textbf{Ind.} &
+		\color{white}\textbf{Nivel} &
+		\color{white}\textbf{Peso} &
+		\color{white}\textbf{Evidencia observable} \\
 		\hline
-		\rowcolor{uteqgreen}
-		\thcell{Dim.} &
-		\thcell{Nivel} &
-		\thcell{Evidencia observable} \\ \hline
-		\endhead
-		
-		D1 & & \\[1.1cm] \hline
-		D2 & & \\[1.1cm] \hline
-		D3 & & \\[1.1cm] \hline
-		D4 & & \\[1.1cm] \hline
-		D5 & & \\[1.1cm] \hline
-		D6 & & \\[1.1cm] \hline
-		
+		D1 & 3 & 10\% &
+		Se explicaron conceptos de elicitación, IA generativa, riesgos y necesidad de revisión humana. Se realizó una demostración mediante una nueva conversación en Gemini; sin embargo, no se reprodujo completamente la prueba original. \\
+		\hline
+		D2 & 3 & 20\% &
+		Se abordaron la elicitación, los modelos de lenguaje, la generación de requisitos candidatos y la revisión humana. No se verificó una fundamentación explícita en IEEE 29148, SWEBOK o IREB. \\
+		\hline
+		D3 & 1 & 15\% &
+		Se describieron tres actividades de apoyo de la IA: preparar preguntas, examinar información y proponer requisitos candidatos. No se compararon dos o más herramientas o técnicas mediante tres criterios explícitos. \\
+		\hline
+		D4 & 2 & 20\% &
+		En el contexto de PrintFlow se identificaron errores en preguntas y requisitos candidatos generados por IA, recomendando validarlos antes de incorporarlos. Se reconocieron limitaciones, pero faltaron dos razones contextuales explícitas que respaldaran la recomendación. \\
+		\hline
+		D5 & 2 & 25\% &
+		La exposición estuvo a cargo de un solo integrante e incluyó una demostración con Gemini. La duración estimada fue de 8 a 10 minutos frente a los 12 asignados; no se confirmó el cumplimiento de la tolerancia. No hubo preguntas técnicas y no se verificó la legibilidad desde el fondo del aula. \\
+		\hline
+		D6 & 0 & 10\% &
+		Durante la exposición no se observaron referencias bibliográficas ni fuentes visibles que permitieran verificar el respaldo de la información presentada. \\
+		\hline
 	\end{longtable}
+	
+	\normalsize
+	
 	
 	% ------------------------------------------------
 	\section{S3. Nota sugerida}
