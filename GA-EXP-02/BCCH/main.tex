@@ -113,74 +113,84 @@
 	
 	% ------------------------------------------------
 	
-	\section{Registro de indicadores}
-	
-	\small
-	\renewcommand{\arraystretch}{1.08}
-	\setlength{\tabcolsep}{4pt}
-	
-	\begin{longtable}{|>{\centering\arraybackslash}p{0.65cm}|
-			>{\centering\arraybackslash}p{0.65cm}|
-			>{\centering\arraybackslash}p{0.75cm}|p{10.5cm}|}
-		\hline
-		\rowcolor{uteqgreen}
-		\color{white}\textbf{Ind.} &
-		\color{white}\textbf{Nivel} &
-		\color{white}\textbf{Peso} &
-		\color{white}\textbf{Evidencia observable} \\
-		\hline
-		D1 & 3 & 10\% &
-		Se explicaron conceptos de elicitación, IA generativa, riesgos y necesidad de revisión humana. Se realizó una demostración mediante una nueva conversación en Gemini; sin embargo, no se reprodujo completamente la prueba original. \\
-		\hline
-		D2 & 3 & 20\% &
-		Se abordaron la elicitación, los modelos de lenguaje, la generación de requisitos candidatos y la revisión humana. No se verificó una fundamentación explícita en IEEE 29148, SWEBOK o IREB. \\
-		\hline
-		D3 & 1 & 15\% &
-		Se describieron tres actividades de apoyo de la IA: preparar preguntas, examinar información y proponer requisitos candidatos. No se compararon dos o más herramientas o técnicas mediante tres criterios explícitos. \\
-		\hline
-		D4 & 2 & 20\% &
-		En el contexto de PrintFlow se identificaron errores en preguntas y requisitos candidatos generados por IA, recomendando validarlos antes de incorporarlos. Se reconocieron limitaciones, pero faltaron dos razones contextuales explícitas que respaldaran la recomendación. \\
-		\hline
-		D5 & 2 & 25\% &
-		La exposición estuvo a cargo de un solo integrante e incluyó una demostración con Gemini. La duración estimada fue de 8 a 10 minutos frente a los 12 asignados; no se confirmó el cumplimiento de la tolerancia. No hubo preguntas técnicas y no se verificó la legibilidad desde el fondo del aula. \\
-		\hline
-		D6 & 0 & 10\% &
-		Durante la exposición no se observaron referencias bibliográficas ni fuentes visibles que permitieran verificar el respaldo de la información presentada. \\
-		\hline
-	\end{longtable}
-	
-	\normalsize
-	
+\section{Registro de indicadores}
+
+\small
+\renewcommand{\arraystretch}{1.08}
+\setlength{\tabcolsep}{4pt}
+
+\begin{longtable}{|>{\centering\arraybackslash}p{0.65cm}|
+		>{\centering\arraybackslash}p{0.65cm}|
+		>{\centering\arraybackslash}p{0.75cm}|p{10.5cm}|}
+	\hline
+	\rowcolor{uteqgreen}
+	\color{white}\textbf{Ind.} &
+	\color{white}\textbf{Nivel} &
+	\color{white}\textbf{Peso} &
+	\color{white}\textbf{Evidencia observable} \\
+	\hline
+	D1 & 3 & 10\% &
+	Explicó conceptos de elicitación, IA generativa, riesgos y revisión humana. Realizó una demostración mediante una nueva conversación en Gemini, aunque no reprodujo completamente la prueba original. \\
+	\hline
+	D2 & 4 & 20\% &
+	Demostró comprensión de la elicitación, los modelos de lenguaje, la generación de requisitos candidatos y la revisión humana. Respondió sobre contenidos que no había preparado directamente, evidenciando dominio de los conceptos explicados. No se verificó fundamentación explícita en IEEE 29148, SWEBOK o IREB. \\
+	\hline
+	D3 & 1 & 15\% &
+	Describió tres actividades de apoyo de la IA: preparar preguntas, examinar información y proponer requisitos candidatos. No comparó dos o más herramientas o técnicas mediante tres criterios explícitos. \\
+	\hline
+	D4 & 2 & 20\% &
+	En el contexto de PrintFlow identificó errores en preguntas y requisitos candidatos generados por IA y recomendó validarlos antes de incorporarlos. Reconoció limitaciones, aunque faltaron dos razones contextuales explícitas para respaldar la recomendación. \\
+	\hline
+	D5 & 4 & 25\% &
+	El expositor asumió individualmente la presentación debido a la ausencia de sus compañeros y mantuvo la continuidad de la exposición. Utilizó Gemini en la demostración y respondió sobre contenidos que no había preparado directamente. La duración estimada fue de 8 a 10 minutos frente a los 12 asignados; no se confirmó la tolerancia de tiempo. \\
+	\hline
+	D6 & 0 & 10\% &
+	No se observaron referencias bibliográficas ni fuentes visibles durante la exposición. \\
+	\hline
+\end{longtable}
+
+\normalsize
 	
 	% ------------------------------------------------
 	\section{S3. Nota sugerida}
 	
-	\textbf{Fórmula de cálculo:}
+	\small
+	\renewcommand{\arraystretch}{1.05}
+	
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|}
+			\hline
+			\rowcolor{uteqgreen}
+			\color{white}\textbf{Indicador} &
+			\color{white}\textbf{Nivel} &
+			\color{white}\textbf{Peso} &
+			\color{white}\textbf{Aporte} \\
+			\hline
+			D1 & 3 & 10\% & 30 \\
+			D2 & 3 & 20\% & 60 \\
+			D3 & 1 & 15\% & 15 \\
+			D4 & 2 & 20\% & 40 \\
+			D5 & 2 & 25\% & 50 \\
+			D6 & 0 & 10\% & 0 \\
+			\hline
+			\multicolumn{3}{|r|}{\textbf{Total}} & \textbf{195} \\
+			\hline
+		\end{tabular}
+	\end{center}
 	
 	\[
-	N=\frac{10D1+20D2+15D3+20D4+25D5+10D6}{40}
-	\]
-	
-	\textbf{Sustitución de los niveles:}
-	
-	\[
-	N=\frac{10(\quad)+20(\quad)+15(\quad)+20(\quad)+25(\quad)+10(\quad)}{40}
-	\]
-	
-	\[
-	\boxed{N=\qquad/10}
+	\text{Nota} =
+	\frac{10(3)+20(3)+15(1)+20(2)+25(2)+10(0)}{40}
+	=\frac{195}{40}=4.875
 	\]
 	
 	\begin{center}
-		\begin{tabular}{|p{4cm}|p{3cm}|p{3cm}|}
-			\hline
-			\rowcolor{uteqgreen}
-			\thcell{Equipo evaluado} &
-			\thcell{Puntaje} &
-			\thcell{Nota sugerida} \\ \hline
-			& & \\[0.5cm] \hline
-		\end{tabular}
+		\fcolorbox{uteqgreen}{white}{
+			\textbf{\color{uteqgreen}Nota sugerida: 4.88/10}
+		}
 	\end{center}
+	
+	\normalsize
 	
 	% ------------------------------------------------
 	\section{S4. Retroalimentación constructiva}
