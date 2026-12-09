@@ -1,0 +1,401 @@
+
+% Compilar con: pdflatex nain.tex
+% Ejecutar dos veces para actualizar la numeracion de paginas.
+
+\documentclass[11pt,a4paper]{article}
+
+% -------------------------------------------------
+% PAQUETES
+% -------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage[
+left=2.2cm,
+right=2.2cm,
+top=2.6cm,
+bottom=2.4cm,
+headheight=14pt
+]{geometry}
+
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+
+% -------------------------------------------------
+% COLORES
+% -------------------------------------------------
+\definecolor{uteqgreen}{HTML}{0E7A3E}
+\definecolor{uteqgold}{HTML}{E0A800}
+\definecolor{boxbrown}{HTML}{A97F10}
+\definecolor{boxbg}{HTML}{FFF6DC}
+\definecolor{rowgray}{HTML}{EFEFEF}
+
+% -------------------------------------------------
+% CONFIGURACION
+% -------------------------------------------------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.25}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\newcommand{\hdr}[1]{\textcolor{white}{\textbf{#1}}}
+
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+
+% -------------------------------------------------
+% ENCABEZADO Y PIE
+% -------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[L]{\footnotesize UTEQ $\cdot$ Ingeniería de Requerimientos (ISR-401)}
+\fancyhead[R]{\footnotesize EV-PRAC-02 $\cdot$ Parte P $\cdot$ Paralelo A}
+
+\fancyfoot[L]{\footnotesize Prof. Gleiston C. Guerrero-Ulloa, PhD}
+\fancyfoot[R]{\footnotesize Página \thepage\ de \pageref{LastPage}}
+
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\captionsetup{
+	labelfont=normalfont,
+	font=small,
+	labelsep=colon,
+	skip=6pt
+}
+
+% -------------------------------------------------
+% CAJA ANTES DE EMPEZAR
+% -------------------------------------------------
+\newtcolorbox{avisobox}[1]{
+	enhanced,
+	colback=boxbg,
+	colframe=boxbrown,
+	boxrule=0.5pt,
+	arc=4pt,
+	left=8pt,
+	right=8pt,
+	top=6pt,
+	bottom=6pt,
+	fonttitle=\bfseries\small\color{white},
+	title={#1},
+	coltitle=white,
+	colbacktitle=boxbrown,
+	attach boxed title to top left={xshift=0pt,yshift=0pt},
+	boxed title style={
+		sharp corners,
+		boxrule=0pt,
+		left=8pt,
+		right=200pt
+	}
+}
+
+\begin{document}
+	
+	% =================================================
+	% ENUNCIADO ORIGINAL
+	% =================================================
+	
+	% LOGO
+	\begin{center}
+		\IfFileExists{logo_uteq.png}{
+			\includegraphics[width=0.8\textwidth]{logo_uteq.png}
+		}{}
+	\end{center}
+	
+	\vspace{0.2cm}
+	
+	% TITULO
+	\begin{center}
+		{\small Facultad de Ciencias de la Computación $\cdot$ Carrera de Software}\\[6pt]
+		
+		{\Large\bfseries\color{uteqgreen} EV-PRAC-02 --- SUM}\\[6pt]
+		
+		{\small Evaluación parcial de las unidades I y II $\cdot$
+			Parte P: prueba práctica escrita $\cdot$ Paralelo A}
+	\end{center}
+	
+	\vspace{0.1cm}
+	
+	{\color{uteqgold}\hrule height 1.6pt}
+	
+	\vspace{0.2cm}
+	
+	% DATOS
+	\begin{center}
+		\begin{tabular}{|L{3.6cm}|L{11.4cm}|}
+			\hline
+			\rowcolor{uteqgreen}
+			\hdr{Campo} & \hdr{Detalle}\\
+			\hline
+			Estudiante & \rule{0pt}{18pt}\\
+			\hline
+			Paralelo y fecha & A $\cdot$ miércoles 9 de diciembre de 2026\\
+			\hline
+			Duración & 1 hora 45 minutos, individual, a mano, con documentos cerrados, sin teléfono ni computadora\\
+			\hline
+			Resultado de aprendizaje & Aplica técnicas de elicitación y análisis de requisitos para identificar, clasificar y modelar requisitos.\\
+			\hline
+		\end{tabular}
+	\end{center}
+	
+	\vspace{0.2cm}
+	
+	\begin{avisobox}{Antes de empezar}
+		\small
+		Escriba sus apellidos y nombres en cada hoja y numérelas (1 de $n$).
+		Responda las tareas en orden y con su número (T1 a T4).
+		Puede usar una calculadora simple.
+		Toda justificación debe apoyarse en los datos de este caso;
+		una justificación que serviría para cualquier sistema no se acepta.
+		Al terminar, fotografíe cada hoja en presencia del docente y entregue los originales.
+	\end{avisobox}
+	
+	\vspace{0.1cm}
+	
+	{\bfseries Caso: recolección de leche de la Asociación de Ganaderos «El Progreso» (Quevedo)}
+	
+	\emph{Caso ficticio con fines académicos.}
+	
+	La Asociación de Ganaderos «El Progreso» recoge cada mañana la leche de sus socios en cuatro rutas rurales del cantón Quevedo.
+	Hoy los recolectores anotan las entregas en un cuaderno, el técnico de calidad mide la acidez en el centro de acopio y el contador calcula a mano el pago quincenal.
+	Se construirá un sistema que registre las entregas en la ruta, controle la calidad y apoye la liquidación.
+	Las partes interesadas expresaron en entrevistas los enunciados de la Tabla 1 y las posiciones de la Tabla 2.
+	
+	% =================================================
+	% TABLA 1
+	% =================================================
+	
+	\begin{center}
+		\captionof*{table}{Tabla 1: Enunciados recogidos durante la elicitación.}
+	\end{center}
+	
+	\small
+	\rowcolors{2}{white}{rowgray}
+	
+	\begin{longtable}{|C{1.1cm}|L{13.9cm}|}
+		\hline
+		\rowcolor{uteqgreen}
+		\hdr{ID} & \hdr{Enunciado}\\
+		\hline
+		\endfirsthead
+		
+		\hline
+		\rowcolor{uteqgreen}
+		\hdr{ID} & \hdr{Enunciado}\\
+		\hline
+		\endhead
+		
+		R01 & El recolector registra cada entrega de leche con el código del socio, los litros y la hora, en una tableta, durante la ruta.\\
+		\hline
+		R02 & La leche cuya acidez está fuera del rango que fija la norma técnica sanitaria no se recibe y se registra como rechazada.\\
+		\hline
+		R03 & El registro de una entrega se completa en menos de 30 segundos en el 95\,\% de los casos, con cuatro recolectores trabajando a la vez.\\
+		\hline
+		R04 & El sistema obtiene los datos de los socios del sistema contable que la asociación ya usa, a través del servicio web que ese sistema ofrece.\\
+		\hline
+		R05 & Un recolector nuevo registra su primera entrega en menos de 2 minutos, usando solo la ayuda en pantalla.\\
+		\hline
+		R06 & Los datos de pagos y las cuentas bancarias de los socios se almacenan cifrados y solo los consulta el contador, conforme a la Ley Orgánica de Protección de Datos Personales.\\
+		\hline
+		R07 & La tableta sigue registrando entregas sin señal celular durante toda la ruta, de hasta 6 horas, y sincroniza los datos al volver al centro de acopio.\\
+		\hline
+		R08 & El sistema se desarrolla como aplicación web y se instala en el servidor que ya tiene la asociación.\\
+		\hline
+		R09 & La primera versión debe estar en producción antes del 30 de abril de 2027, con un presupuesto máximo de 10\,000 USD.\\
+		\hline
+		R10 & Actualmente las entregas se anotan en un cuaderno por ruta y el pago quincenal se calcula a mano.\\
+		\hline
+		R11 & El contador obtiene la liquidación quincenal de cada socio: litros entregados por el precio vigente, menos los descuentos.\\
+		\hline
+		R12 & El sistema avisa al gerente cuando un socio entrega un 30\,\% menos que su promedio de las últimas cuatro semanas.\\
+		\hline
+		R13 & Los socios consultan desde una aplicación móvil nativa (Android e iOS) sus entregas y el valor de su próximo pago.\\
+		\hline
+		
+	\end{longtable}
+	\normalsize
+	
+	% =================================================
+	% TABLA 2
+	% =================================================
+	
+	\begin{center}
+		\captionof*{table}{Tabla 2: Partes interesadas, peso de su voto y posición expresada.}
+	\end{center}
+	
+	\small
+	\rowcolors{2}{white}{rowgray}
+	
+	\begin{longtable}{|L{3.3cm}|C{1cm}|L{10.7cm}|}
+		\hline
+		\rowcolor{uteqgreen}
+		\hdr{Parte interesada} &
+		\hdr{Peso} &
+		\hdr{Posición expresada en la entrevista}\\
+		\hline
+		\endfirsthead
+		
+		\hline
+		\rowcolor{uteqgreen}
+		\hdr{Parte interesada} &
+		\hdr{Peso} &
+		\hdr{Posición expresada en la entrevista}\\
+		\hline
+		\endhead
+		
+		Gerente de la asociación (G) & 0,4 &
+		«Los socios llaman todos los días a preguntar cuánto se les va a pagar; quiero la aplicación móvil (R13) en esta versión. Sin la liquidación quincenal (R11) no pagamos a tiempo. Cada ruta recoge unas 60 entregas.»\\
+		\hline
+		
+		Recolector de ruta (R) & 0,3 &
+		«En temporada de lluvias recojo hasta 150 entregas por ruta; si registrar toma más de medio minuto, no termino antes de que la leche se dañe (R03). Medir la acidez en cada entrega me retrasa (R02). En la ruta casi no hay señal (R07).»\\
+		\hline
+		
+		Técnico de calidad (Q) & 0,2 &
+		«R02 y R06 no se negocian: son norma sanitaria y ley. Además, cada entrega rechazada debe quedar registrada con su medición de acidez.»\\
+		\hline
+		
+		Encargado de sistemas (S) & 0,1 &
+		«Solo puedo mantener aplicaciones web en nuestro servidor (R08). Una aplicación nativa para dos plataformas no cabe en el plazo ni en el presupuesto (R09). Trabajar sin señal y sincronizar después (R07) es lo de mayor riesgo técnico.»\\
+		\hline
+		
+	\end{longtable}
+	\normalsize
+	
+	% =================================================
+	% TABLA 3
+	% =================================================
+	
+	\begin{center}
+		\captionof*{table}{Tabla 3: Votos de valor (1 = poco valor; 5 = valor máximo) que cada parte interesada dio en el taller de priorización.}
+	\end{center}
+	
+	\begin{center}
+		\small
+		\rowcolors{2}{white}{rowgray}
+		
+		\begin{tabular}{|C{1.6cm}|C{2.6cm}|C{2.6cm}|C{2.6cm}|C{2.6cm}|}
+			\hline
+			\rowcolor{uteqgreen}
+			\hdr{ID} &
+			\hdr{G (0,4)} &
+			\hdr{R (0,3)} &
+			\hdr{Q (0,2)} &
+			\hdr{S (0,1)}\\
+			\hline
+			R01 & 5 & 5 & 4 & 3\\
+			\hline
+			R02 & 3 & 2 & 5 & 3\\
+			\hline
+			R03 & 3 & 5 & 2 & 4\\
+			\hline
+			R05 & 2 & 4 & 2 & 3\\
+			\hline
+			R06 & 4 & 2 & 5 & 4\\
+			\hline
+			R07 & 4 & 5 & 3 & 1\\
+			\hline
+			R11 & 5 & 3 & 3 & 2\\
+			\hline
+			R12 & 3 & 4 & 4 & 2\\
+			\hline
+			R13 & 5 & 1 & 1 & 1\\
+			\hline
+		\end{tabular}
+	\end{center}
+	
+	% =================================================
+	% TAREAS ORIGINALES
+	% =================================================
+	
+	\newpage
+	
+	\section*{\normalsize 1. Tareas}
+	
+	\textbf{T1. Clasificación} (tiempo sugerido: 25 minutos).
+	
+	Clasifique cada uno de los 13 enunciados de la Tabla 1 como funcional, no funcional (indique la característica de ISO/IEC 25010:2023 y, si puede, la subcaracterística), restricción, requisito de dominio, requisito de proceso o no requisito. Justifique cada clasificación en una línea.
+	
+	\vspace{3mm}
+	
+	\textbf{T2. MoSCoW} (tiempo sugerido: 25 minutos).
+	
+	Aplique MoSCoW a los enunciados que, según su T1, son requisitos del producto que se pueden priorizar. Para los que no prioriza, explique en una línea por qué. Justifique cada categoría con datos del caso (posiciones, normativa, plazo, presupuesto o dependencias entre requisitos), use las cuatro categorías y respete la capacidad: no más del 60\,\% de los requisitos priorizados puede ser \emph{Must}.
+	
+	\vspace{3mm}
+	
+	\textbf{T3. Votación ponderada} (tiempo sugerido: 25 minutos).
+	
+	Con los pesos de la Tabla 2 y los votos de la Tabla 3, calcule el puntaje de cada requisito con	\[
+	P=0{,}4G+0{,}3R+0{,}2Q+0{,}1S
+	\]	mostrando la operación completa. Ordene los requisitos de mayor a menor puntaje y explique al menos dos diferencias entre ese orden y su tabla MoSCoW.
+	
+	\vspace{3mm}
+	
+	\textbf{T4. Conflictos y negociación} (tiempo sugerido: 25 minutos).
+	
+	Identifique al menos dos conflictos del caso. Para cada uno indique los requisitos involucrados, las partes interesadas, la posición de cada una, el tipo de conflicto (de datos, de intereses, de valores, estructural o de relación) y una resolución argumentada: si es \emph{win-win}, diga qué cede y qué gana cada parte; si usa otra estrategia (aclaración, priorización, compromiso o escalada), diga por qué es la adecuada. Indique cómo cambia su tabla MoSCoW con el acuerdo.
+	
+	Reserve los últimos 5 minutos para revisar que cada tarea tenga su número y que sus hojas estén numeradas.
+	
+	% =================================================
+	% RESOLUCION MANUSCRITA TRANSCRITA
+	% =================================================
+	
+	\newpage
+	
+	\section*{\normalsize Resolución}
+	
+	% =================================================
+	% T1. CLASIFICACION
+	% =================================================
+	
+	\textbf{T1. Clasificación}
+	
+	\small
+
+	
+	\normalsize
+	
+	% =================================================
+	% T2. MOSCOW
+	% =================================================
+	
+	
+	\textbf{T2. MoSCoW}
+	
+		
+	% =================================================
+	% T3. VOTACION PONDERADA
+	% =================================================
+	
+	\newpage
+	
+	\textbf{T3. Votación ponderada}
+	
+	% =================================================
+	% T4. CONFLICTOS Y NEGOCIACION
+	% =================================================
+	
+	%\newpage
+	
+	\textbf{T4. Conflictos y negociación}
+
+\end{document}
