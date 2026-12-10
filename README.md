@@ -1,104 +1,141 @@
-# EV-PRAC-02 — Evaluación parcial de las unidades I y II
+# ISR-401: Repositorio personal
 
-## Datos de la actividad
+Repositorio personal de **Saltos Tello Joseph Orlando** para la asignatura Ingeniería de Requerimientos (ISR-401), cuarto semestre de Software, paralelo A, Universidad Técnica Estatal de Quevedo (UTEQ).
 
-- **Asignatura:** Ingeniería de Requerimientos (ISR-401).
-- **Nivel:** Cuarto semestre.
-- **Paralelo:** A.
-- **Semana:** 7.
-- **Tipo:** Evaluación sumativa individual.
-- **Modalidad:** Presencial.
-- **Fecha de evaluación:** Miércoles, 9 de diciembre de 2026.
-- **Ponderación:** 1,50 puntos.
+## Contenido
 
-## Descripción
+| **Carpeta** | **Actividad** | **Descripción** |
+| --- | --- | --- |
+| [`EV-PRAC-02`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/EV-PRAC-02) | EV-PRAC-02: Evaluación parcial U I y II (caso «El Progreso») | Transcripción fiel de la prueba escrita a mano: T1 clasificación, T2 MoSCoW, T3 votación ponderada y T4 conflictos y negociación |
+| [`GA-EXP-02`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/GA-EXP-02) | GA-SUM-02 (EXP-1): Evaluación de pares de exposición | Informes de evaluación del equipo CES a los equipos AALM, BCCH y FNR |
+| [`EV-PRAC-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/EV-PRAC-01) | EV-PRAC-01: Transcripción fiel (caso FRÍOVAC) | Guía-rúbrica con la transcripción fiel de la prueba escrita a mano (T1 y T2) y anexo de fotografías |
+| [`TA-IND-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/TA-IND-01) | TA-IND-01 | Actividad individual sobre tipos de requisitos: aplicación móvil Eneba para Android |
+| [`FORM-TL-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/FORM-TL-01) | FORM-TL-01 | Taller de clasificación y análisis de requisitos: plataforma de gestión de citas médicas |
+| [`formativas/GA-SIM-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/formativas/GA-SIM-01) | GA-SIM-01 | Simulación de priorización y negociación entre roles (caso de inscripciones universitarias) |
 
-Evaluación parcial correspondiente a las unidades I y II de Ingeniería de Requerimientos. Comprende una evaluación teórica mediante el SGA y una evaluación práctica escrita realizada presencialmente.
+## EV-PRAC-02: Evaluación parcial (caso «El Progreso»)
 
-## Actividades evaluadas
+`EV-PRAC-02/main.tex` es la transcripción de la evaluación parcial de las unidades I y II, escrita a mano el 9 de diciembre de 2026, sobre el caso de recolección de leche de la Asociación de Ganaderos «El Progreso» (Quevedo). Las fotografías de las hojas están en `EV-PRAC-02/evidencias/` (`hoja-01.jpeg` a `hoja-04.jpeg`) y el PDF compilado es `EV-PRAC-02/main.pdf`. El detalle de la actividad, la rúbrica y la compilación están en [`EV-PRAC-02/README.md`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/blob/main/EV-PRAC-02/README.md).
 
-### T1. Clasificación de requisitos
+## GA-EXP-02: Evaluación de pares de exposición
 
-Clasificar los enunciados según su naturaleza:
+Informes individuales de evaluación de las exposiciones de GA-SUM-02 (EXP-1, S5), realizadas el 1 de diciembre de 2026. Hay un informe por cada equipo observado, cada uno en su propia carpeta con su `main.tex` y su `main.pdf`:
 
-- Requisito funcional.
-- Requisito no funcional.
-- Restricción.
-- Requisito de dominio.
-- Requisito de proceso.
-- No requisito.
+| **Equipo** | **Tema de la exposición** |
+| --- | --- |
+| `AALM` | Herramienta TraceCloud para la gestión de requisitos |
+| `BCCH` | IA generativa como apoyo a la elicitación |
+| `FNR` | Técnicas de elicitación y herramientas automatizadas: demostración con StrictDoc sobre el PFC Pauly Creative's Craft |
 
-En los requisitos no funcionales se debe identificar la característica o subcaracterística correspondiente de ISO/IEC 25010.
+Los tres informes usan el logo compartido `GA-EXP-02/imagenes/uteq.png` (ruta `../imagenes/uteq.png`), por lo que cada informe se compila desde su propia carpeta.
 
-### T2. Priorización MoSCoW
+## EV-PRAC-01: Transcripción fiel (caso FRÍOVAC)
 
-Clasificar los requisitos utilizando las categorías:
+`EV-PRAC-01/main.tex` es la guía-rúbrica del docente con la transcripción fiel de la prueba escrita a mano el 18 de noviembre de 2026, debajo de cada tarea respondida (T1 y T2). Las fotografías de las hojas están en `EV-PRAC-01/evidencias/` (`hoja-1.jpg` a `hoja-4.jpg`) y se incluyen en el anexo del PDF.
 
-- **Must:** imprescindible.
-- **Should:** importante.
-- **Could:** deseable.
-- **Won't:** no se implementará en esta versión.
+## TA-IND-01 y FORM-TL-01
 
-Se debe justificar la prioridad asignada a cada requisito. La categoría Must no debe superar el 60 % de los requisitos.
+- **TA-IND-01** (entrega 11/11/2026): requisitos de la aplicación Eneba v1.90.40 para Android, con capturas de pantalla en `TA-IND-01/Evidencias/` y bibliografía en `referencias.bib` (estilo `IEEEtran`, se procesa con BibTeX).
+- **FORM-TL-01** (entrega 07/11/2026): clasificación de enunciados de una plataforma de citas médicas, con las figuras `1.png`, `2.png` y `3.png` en la misma carpeta. El PDF compilado se llama `FORM_TL_01.pdf`.
 
-### T3. Votación ponderada
+## Estructura
 
-Aplicar el método de votación ponderada utilizando los pesos establecidos para los interesados. Se deben presentar las operaciones y los resultados obtenidos para cada requisito.
-
-### T4. Conflictos y negociación
-
-Identificar al menos dos conflictos entre los interesados, explicar sus causas y proponer soluciones mediante negociación, buscando acuerdos que beneficien a las partes involucradas.
-
-## Rúbrica de evaluación
-
-| Criterio | Ponderación |
-|---|---:|
-| D1 | 10 % |
-| D2 | 30 % |
-| D3 | 30 % |
-| D4 | 20 % |
-| D5 | 10 % |
-| **Total** | **100 %** |
-
-> La información disponible de la actividad indica los porcentajes de D1 a D5, pero no detalla sus nombres ni descriptores. Por ello, no se agregan criterios que no estén especificados.
-
-## Condiciones de entrega
-
-- La evaluación es individual.
-- Se deben conservar las hojas originales de la evaluación.
-- Se deben incluir fotografías de las hojas desarrolladas en la carpeta `evidencias/`.
-- La resolución debe transcribirse fielmente en `main.tex`.
-- El documento debe compilarse para generar `main.pdf`.
-- El repositorio debe incluir instrucciones para reproducir la compilación.
-- La entrega debe estar disponible en GitHub antes de la fecha y hora límite establecidas en el SGA.
-- El trabajo debe respetar la integridad académica.
-
-## Estructura de esta carpeta
-
-```text
-EV-PRAC-02/
-├── evidencias/
-│   ├── hoja-01.jpg
-│   ├── hoja-02.jpg
-│   └── ...
-├── main.tex
-├── main.pdf
-└── README.md
+```
+ISR401-Saltos-Joseph/
+├── README.md
+├── EV-PRAC-02/
+│   ├── README.md          detalle de la evaluación parcial
+│   ├── main.tex           transcripción fiel
+│   ├── main.pdf           PDF compilado
+│   ├── logo_uteq.png      logo de la portada
+│   └── evidencias/        hoja-01.jpeg, hoja-02.jpeg, hoja-03.jpeg, hoja-04.jpeg
+├── GA-EXP-02/
+│   ├── imagenes/          uteq.png (logo compartido)
+│   ├── AALM/              main.tex, main.pdf
+│   ├── BCCH/              main.tex, main.pdf
+│   └── FNR/               main.tex, main.pdf
+├── EV-PRAC-01/
+│   ├── main.tex           archivo principal
+│   ├── main.pdf           PDF compilado
+│   ├── referencias.bib    referencias
+│   └── evidencias/        hoja-1.jpg, hoja-2.jpg, hoja-3.jpg, hoja-4.jpg
+├── TA-IND-01/
+│   ├── main.tex
+│   ├── main.pdf
+│   ├── referencias.bib    bibliografía (IEEEtran)
+│   └── Evidencias/        capturas de pantalla de Eneba
+├── FORM-TL-01/
+│   ├── main.tex
+│   ├── FORM_TL_01.pdf
+│   ├── referencias.bib
+│   └── 1.png, 2.png, 3.png
+└── formativas/
+    └── GA-SIM-01/
+        ├── main.tex
+        ├── main.pdf
+        └── imagenes/      uteq.png
 ```
 
-## Compilación del documento
+## Cómo compilar con TeXstudio y MiKTeX
 
-El archivo fuente `main.tex` y el PDF compilado `main.pdf` se encuentran dentro de esta misma carpeta `EV-PRAC-02/`. Por tanto, no es necesario buscar el PDF en la raíz del repositorio.
+Configuración usada:
 
-Para volver a generar el PDF, abrir PowerShell en esta carpeta y ejecutar:
+| **Herramienta** | **Valor** |
+| --- | --- |
+| Editor | TeXstudio |
+| Distribución LaTeX | MiKTeX (actualizada) |
+| Compilador | PdfLaTeX |
+| Bibliografía | BibTeX (solo en TA-IND-01) |
+| Archivo principal | `main.tex` de cada carpeta |
+
+Todos los paquetes usados (inputenc, fontenc, babel, helvet, geometry, graphicx, array, tabularx, longtable, booktabs, colortbl, xcolor, enumitem, fancyhdr, lastpage, titlesec, tcolorbox, caption, float, amsmath, setspace, pdflscape, needspace, url, xurl, hyperref) vienen en MiKTeX. Si falta alguno, MiKTeX ofrece instalarlo la primera vez que se compila: aceptar la ventana de instalación.
+
+### Pasos
+
+1. Clonar el repositorio o descargarlo con **Code → Download ZIP** y descomprimirlo.
+2. Abrir TeXstudio y, en **Opciones → Configurar TeXstudio → Producción**, comprobar que:
+   - **Compilador por defecto** sea `PdfLaTeX`.
+   - **Bibliografía por defecto** sea `BibTeX`.
+3. Abrir con **Archivo → Abrir** el `main.tex` de la carpeta que se quiere compilar (por ejemplo `EV-PRAC-02/main.tex`). No mover el archivo: las imágenes se buscan con rutas relativas a su carpeta.
+4. Pulsar **Compilar y ver** (F5).
+5. En **TA-IND-01**, que tiene bibliografía: pulsar **Herramientas → Bibliografía** (F8) y luego **Compilar y ver** (F5) dos veces.
+6. En los demás documentos basta con pulsar F5 dos veces para que se actualicen el total de páginas y las referencias internas.
+
+El PDF se genera en la misma carpeta que el `main.tex`.
+
+### Si algo falla
+
+- **`File '...png' not found` o `...jpg' not found`:** comprobar que las carpetas `evidencias`, `Evidencias` o `imagenes` estén en el mismo lugar que en la estructura de arriba. Los nombres distinguen mayúsculas y extensión (`.jpg` y `.jpeg` no son lo mismo).
+- **En GA-EXP-02 no aparece el logo:** la carpeta `imagenes` debe estar dentro de `GA-EXP-02/`, al mismo nivel que `AALM`, `BCCH` y `FNR`.
+- **`Package babel Error: Unknown option 'spanish'`:** falta el idioma español en MiKTeX. Abrir **MiKTeX Console → Packages**, instalar `babel-spanish` y compilar de nuevo.
+- **Las citas salen como [?] en TA-IND-01:** ejecutar F8 (BibTeX) y luego F5 dos veces. Si sigue igual, borrar los archivos auxiliares con **Herramientas → Limpiar archivos auxiliares** y repetir.
+- **Error con XeLaTeX o LuaLaTeX:** cambiar el compilador a `PdfLaTeX` en **Opciones → Configurar TeXstudio → Producción**.
+- **MiKTeX no instala paquetes:** abrir **MiKTeX Console**, pulsar **Check for updates**, actualizar y activar **Always install missing packages on-the-fly** en **Settings**.
+
+## Compilar desde la terminal (alternativa)
+
+Con MiKTeX instalado, desde PowerShell en la carpeta del repositorio:
 
 ```powershell
-pdflatex main.tex
+cd EV-PRAC-02
+pdflatex main
+pdflatex main
 ```
 
-Si se requiere actualizar referencias, índices o numeración, ejecutar el comando nuevamente.
+Para TA-IND-01, que usa bibliografía:
 
-## Repositorio
+```powershell
+cd TA-IND-01
+pdflatex main
+bibtex main
+pdflatex main
+pdflatex main
+```
 
-- **GitHub:** https://github.com/jsaltost-dev/ISR401-Saltos-Joseph
-- **Ubicación de la actividad:** `EV-PRAC-02/`
+Para un informe de GA-EXP-02 (desde su propia carpeta):
+
+```powershell
+cd GA-EXP-02\FNR
+pdflatex main
+pdflatex main
+```
