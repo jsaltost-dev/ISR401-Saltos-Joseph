@@ -471,17 +471,80 @@ El puntaje de cada requisito es la suma de los puntos de los cinco perfiles, y e
 	
 	\section*{6. Comparación y análisis de resultados}
 	
-	\subsection*{6.1. Comparación de las tres técnicas}
+		\subsection*{6.1. Comparación de las tres técnicas}
 	
-	% Comparación de MoSCoW, Kano y votación ponderada.
+	El orden Kano usa $M>O>A>I$ y, dentro de la misma clase, el mayor $|CS^{-}|$ y luego el mayor $CS^{+}$. En la tabla, $R$ es el rango.
+	{\footnotesize\renewcommand{\arraystretch}{1.0}\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+		\begin{longtable}{@{}l p{0.32\textwidth} cr cr rr@{}}
+			\caption{Tres órdenes sobre las ocho características}\label{tab:tres}\\
+			\toprule
+			ID & Característica & MoS. & $R$ & Kano & $R$ & Votos & $R$ \\
+			\midrule
+			\endfirsthead
+			\toprule
+			ID & Característica & MoS. & $R$ & Kano & $R$ & Votos & $R$ \\
+			\midrule
+			\endhead
+			\bottomrule
+			\endlastfoot
+			RF-01 & Reserva de turnos en línea & M & 2{,}0 & O & 3{,}0 & 74 & 1{,}0 \\
+			RF-05 & Cola de espera sin cita & M & 2{,}0 & M & 1{,}0 & 48 & 2{,}0 \\
+			RF-04 & Recordatorio por WhatsApp & S & 4{,}5 & A & 4{,}0 & 35 & 3{,}0 \\
+			RF-08 & Cierre diario de caja & M & 2{,}0 & I & 7{,}0 & 29 & 4{,}0 \\
+			RF-09 & Cálculo de comisiones & S & 4{,}5 & M & 2{,}0 & 25 & 5{,}0 \\
+			RF-10 & Historial del cliente & C & 6{,}5 & A & 5{,}0 & 22 & 6{,}0 \\
+			RF-12 & Programa de fidelidad & W & 8{,}0 & I & 8{,}0 & 16 & 7{,}0 \\
+			RC-7 & Funcionamiento sin Internet & C & 6{,}5 & I & 6{,}0 & 7 & 8{,}0 \\
+		\end{longtable}
+	}
+	Correlaciones entre pares sobre estas ocho características (solo descriptivas): MoSCoW y Kano, 0{,}556; MoSCoW y votación, 0{,}865; Kano y votación, 0{,}643.
 	
 	\subsection*{6.2. Coincidencias y discrepancias}
 	
-	% Análisis de los resultados.
+	\textbf{Coincidencias.} La reserva en línea queda primera o entre las primeras en los tres métodos. La cola sin cita también es prioritaria en los tres. La fidelidad y el funcionamiento sin Internet quedan al final. Estas coincidencias dan la base más firme de la lista.
+	
+	\textbf{Discrepancias.}
+	\begin{itemize}
+		\item \textbf{Cierre de caja:} \emph{Must} y cuarto en votos, pero séptimo en Kano. Solo lo necesitan el propietario y la cajera. Se mantiene como \emph{Must} porque responde a un control del negocio.
+		\item \textbf{Comisiones:} segundo en Kano, pero \emph{Should} y quinto en votos. Para el personal es básico; admite una hoja de cálculo al inicio y su clase Kano es un desempate frágil.
+		\item \textbf{Recordatorio y cancelación:} RF-04 (35) y RF-03 (34) superan en votos a los \emph{Must} RF-06 (31) y RF-08 (29). Los clientes pesan en esas funciones. RF-06 sigue siendo \emph{Must} por dependencia: sin catálogo no hay reserva ni cobro.
+		\item \textbf{Seguridad, datos y respaldo:} RC-4, RC-5 y RC-6 son \emph{Must} con 13, 12 y 8 puntos. La obligación legal de proteger datos \cite{lopdp} y el riesgo de pérdida no se deciden por popularidad.
+	\end{itemize}
+	Cada método responde a una pregunta distinta: MoSCoW, qué es necesario para operar; Kano, cómo afecta a la satisfacción; la votación, qué prefiere quien reparte un recurso escaso. Ninguno sustituye a los otros.
 	
 	\subsection*{6.3. Correlación de rangos de Spearman}
 	
-	% Fórmula, procedimiento, cálculo e interpretación.
+	La correlación de Spearman mide si dos órdenes avanzan en el mismo sentido, de $-1$ a $1$ \cite{spearman1904}. Como MoSCoW tiene muchos empates, se usan rangos promedio y se calcula Pearson sobre esos rangos:
+	\[
+	\rho=\frac{\sum (R_M-\bar R_M)(R_V-\bar R_V)}{\sqrt{\sum (R_M-\bar R_M)^2\,\sum (R_V-\bar R_V)^2}}.
+	\]
+	{\footnotesize\renewcommand{\arraystretch}{1.0}\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+		\begin{table}[H]
+			\centering
+			\caption{Rangos de MoSCoW y de la votación}
+			\setlength{\tabcolsep}{4pt}
+			\begin{tabular}{@{}lcrrrr@{\hspace{2em}}lcrrrr@{}}
+				\toprule
+				ID & MoS. & $R_M$ & $R_V$ & $d$ & $d^2$ & ID & MoS. & $R_M$ & $R_V$ & $d$ & $d^2$\\
+				\midrule
+				RF-01 & M & 5{,}5 & 1{,}0 & 4{,}5 & 20{,}25  & RF-11 & C & 18{,}0 & 16{,}5 & 1{,}5 & 2{,}25 \\
+				RF-02 & M & 5{,}5 & 3{,}5 & 2{,}0 & 4{,}00  & RF-12 & W & 20{,}0 & 13{,}5 & 6{,}5 & 42{,}25 \\
+				RF-03 & S & 13{,}5 & 6{,}0 & 7{,}5 & 56{,}25  & RC-1 & S & 13{,}5 & 11{,}5 & 2{,}0 & 4{,}00 \\
+				RF-04 & S & 13{,}5 & 5{,}0 & 8{,}5 & 72{,}25  & RC-2 & S & 13{,}5 & 13{,}5 & 0{,}0 & 0{,}00 \\
+				RF-05 & M & 5{,}5 & 2{,}0 & 3{,}5 & 12{,}25  & RC-3 & M & 5{,}5 & 11{,}5 & -6{,}0 & 36{,}00 \\
+				RF-06 & M & 5{,}5 & 7{,}0 & -1{,}5 & 2{,}25  & RC-4 & M & 5{,}5 & 15{,}0 & -9{,}5 & 90{,}25 \\
+				RF-07 & M & 5{,}5 & 3{,}5 & 2{,}0 & 4{,}00  & RC-5 & M & 5{,}5 & 16{,}5 & -11{,}0 & 121{,}00 \\
+				RF-08 & M & 5{,}5 & 8{,}0 & -2{,}5 & 6{,}25  & RC-6 & M & 5{,}5 & 18{,}0 & -12{,}5 & 156{,}25 \\
+				RF-09 & S & 13{,}5 & 9{,}0 & 4{,}5 & 20{,}25  & RC-7 & C & 18{,}0 & 19{,}0 & -1{,}0 & 1{,}00 \\
+				RF-10 & C & 18{,}0 & 10{,}0 & 8{,}0 & 64{,}00  & RC-8 & S & 13{,}5 & 20{,}0 & -6{,}5 & 42{,}25 \\
+				\bottomrule
+			\end{tabular}
+		\end{table}
+	}
+	Con los 20 requisitos se obtiene $\rho_S=0{,}384$.
+	La suma de $d^2$ es 757{,}00. La fórmula abreviada $1-6\sum d^2/[n(n^2-1)]$ daría 0{,}431, pero no es exacta cuando hay empates, por lo que se reporta 0{,}384.
+	
+	El valor indica una relación positiva débil a moderada. Con $n=20$ no alcanza el valor crítico bilateral habitual de 0,447 al 5\,\%, así que no puede afirmarse que ambos órdenes coincidan. La diferencia se concentra en la calidad: si se calcula solo con los 12 funcionales, $\rho_S=0{,}782$, y con los 8 de calidad, $\rho_S=0{,}269$.
 	
 	\section*{7. Propuesta de priorización final}
 	
