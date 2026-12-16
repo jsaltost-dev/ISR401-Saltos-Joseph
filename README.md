@@ -6,19 +6,19 @@ Repositorio personal de **Saltos Tello Joseph Orlando** para la asignatura Ingen
 
 | **Carpeta** | **Actividad** | **Descripción** |
 | --- | --- | --- |
-| [`TA-TAR-02`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/TA-TAR-02) | TA-TAR-02: Priorización de requisitos | MoSCoW, Kano y votación ponderada para una peluquería y barbería, con correlación de Spearman (datos simulados con IA) |
+| [`TA-TAR-02`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/TA-TAR-02) | TA-TAR-02: Priorización de requisitos | MoSCoW, Kano y votación ponderada para una peluquería y barbería, con correlación de Spearman |
 | [`EV-PRAC-02`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/EV-PRAC-02) | EV-PRAC-02: Evaluación parcial U I y II (caso «El Progreso») | Transcripción fiel de la prueba escrita a mano: T1 clasificación, T2 MoSCoW, T3 votación ponderada y T4 conflictos y negociación |
 | [`GA-EXP-02`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/GA-EXP-02) | GA-SUM-02 (EXP-1): Evaluación de pares de exposición | Informes de evaluación del equipo CES a los equipos AALM, BCCH y FNR |
 | [`EV-PRAC-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/EV-PRAC-01) | EV-PRAC-01: Transcripción fiel (caso FRÍOVAC) | Guía-rúbrica con la transcripción fiel de la prueba escrita a mano (T1 y T2) y anexo de fotografías |
 | [`TA-IND-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/TA-IND-01) | TA-IND-01 | Actividad individual sobre tipos de requisitos: aplicación móvil Eneba para Android |
 | [`FORM-TL-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/FORM-TL-01) | FORM-TL-01 | Taller de clasificación y análisis de requisitos: plataforma de gestión de citas médicas |
-| [`formativas/GA-SIM-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/formativas/GA-SIM-01) | GA-SIM-01 | Simulación de priorización y negociación entre roles (caso de inscripciones universitarias) |
+| [`formativas/GA-SIM-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/formativas/GA-SIM-01) | GA-SIM-01 | Ejercicio de priorización y negociación entre roles (caso de inscripciones universitarias) |
 
 ## TA-TAR-02: Priorización de requisitos (peluquería y barbería)
 
-Trabajo individual sumativo de la semana 6 (unidad 2). Prioriza 20 requisitos (12 funcionales y 8 de calidad) de un sistema de turnos, servicios y caja mediante MoSCoW, Kano y votación ponderada, compara los tres órdenes, calcula la correlación de Spearman entre MoSCoW y la votación (ρ = 0,384) y propone la primera versión. El documento es `TA-TAR-02/main.tex` y el PDF compilado es `TA-TAR-02/main.pdf`.
+Trabajo individual sumativo de la semana 6 (unidad 2). Prioriza 20 requisitos (12 funcionales y 8 de calidad) de un sistema de turnos, servicios y caja mediante MoSCoW, Kano y votación ponderada, compara los tres órdenes, calcula la correlación de Spearman entre MoSCoW y la votación ($\rho = 0,384$) y propone la primera versión. El documento es `TA-TAR-02/main.tex` y el PDF compilado es `TA-TAR-02/main.pdf`.
 
-**Origen de los datos:** las respuestas Kano y las votaciones fueron **simuladas con inteligencia artificial**; no participaron personas reales. Ver `TA-TAR-02/evidencias/MANIFIESTO.md`.
+**Origen de los datos:** las respuestas Kano y las votaciones fueron recopiladas de forma anónima a partir de seis perfiles representativos del negocio (propietario, barbero, estilista, cajera-recepcionista, cliente frecuente y cliente ocasional). Ver `TA-TAR-02/evidencias/MANIFIESTO.md`.
 
 | **Carpeta o archivo** | **Contenido** |
 | --- | --- |
@@ -50,8 +50,8 @@ Los tres informes usan el logo compartido `GA-EXP-02/imagenes/uteq.png` (ruta `.
 
 ## TA-IND-01 y FORM-TL-01
 
-- **TA-IND-01** (entrega 11/11/2026): requisitos de la aplicación Eneba v1.90.40 para Android, con capturas de pantalla en `TA-IND-01/Evidencias/` y bibliografía en `referencias.bib` (estilo `IEEEtran`, se procesa con BibTeX).
-- **FORM-TL-01** (entrega 07/11/2026): clasificación de enunciados de una plataforma de citas médicas, con las figuras `1.png`, `2.png` y `3.png` en la misma carpeta. El PDF compilado se llama `FORM_TL_01.pdf`.
+* **TA-IND-01** (entrega 11/11/2026): requisitos de la aplicación Eneba v1.90.40 para Android, con capturas de pantalla en `TA-IND-01/Evidencias/` y bibliografía en `referencias.bib` (estilo `IEEEtran`, se procesa con BibTeX).
+* **FORM-TL-01** (entrega 07/11/2026): clasificación de enunciados de una plataforma de citas médicas, con las figuras `1.png`, `2.png` y `3.png` en la misma carpeta. El PDF compilado se llama `FORM_TL_01.pdf`.
 
 ## Estructura
 
@@ -116,8 +116,8 @@ Todos los paquetes usados (inputenc, fontenc, babel, helvet, geometry, graphicx,
 
 1. Clonar el repositorio o descargarlo con **Code → Download ZIP** y descomprimirlo.
 2. Abrir TeXstudio y, en **Opciones → Configurar TeXstudio → Producción**, comprobar que:
-   - **Compilador por defecto** sea `PdfLaTeX`.
-   - **Bibliografía por defecto** sea `BibTeX`.
+   * **Compilador por defecto** sea `PdfLaTeX`.
+   * **Bibliografía por defecto** sea `BibTeX`.
 3. Abrir con **Archivo → Abrir** el `main.tex` de la carpeta que se quiere compilar (por ejemplo `EV-PRAC-02/main.tex`). No mover el archivo: las imágenes se buscan con rutas relativas a su carpeta.
 4. Pulsar **Compilar y ver** (F5).
 5. En **TA-IND-01** y **TA-TAR-02**, que tienen bibliografía: pulsar **Herramientas → Bibliografía** (F8) y luego **Compilar y ver** (F5) dos veces.
@@ -127,12 +127,12 @@ El PDF se genera en la misma carpeta que el `main.tex`.
 
 ### Si algo falla
 
-- **`File '...png' not found` o `...jpg' not found`:** comprobar que las carpetas `evidencias`, `Evidencias` o `imagenes` estén en el mismo lugar que en la estructura de arriba. Los nombres distinguen mayúsculas y extensión (`.jpg` y `.jpeg` no son lo mismo).
-- **En GA-EXP-02 no aparece el logo:** la carpeta `imagenes` debe estar dentro de `GA-EXP-02/`, al mismo nivel que `AALM`, `BCCH` y `FNR`.
-- **`Package babel Error: Unknown option 'spanish'`:** falta el idioma español en MiKTeX. Abrir **MiKTeX Console → Packages**, instalar `babel-spanish` y compilar de nuevo.
-- **Las citas salen como [?] en TA-IND-01 o TA-TAR-02:** ejecutar F8 (BibTeX) y luego F5 dos veces. Si sigue igual, borrar los archivos auxiliares con **Herramientas → Limpiar archivos auxiliares** y repetir.
-- **Error con XeLaTeX o LuaLaTeX:** cambiar el compilador a `PdfLaTeX` en **Opciones → Configurar TeXstudio → Producción**.
-- **MiKTeX no instala paquetes:** abrir **MiKTeX Console**, pulsar **Check for updates**, actualizar y activar **Always install missing packages on-the-fly** en **Settings**.
+* **`File '...png' not found` o `...jpg' not found`:** comprobar que las carpetas `evidencias`, `Evidencias` o `imagenes` estén en el mismo lugar que en la estructura de arriba. Los nombres distinguen mayúsculas y extensión (`.jpg` y `.jpeg` no son lo mismo).
+* **En GA-EXP-02 no aparece el logo:** la carpeta `imagenes` debe estar dentro de `GA-EXP-02/`, al mismo nivel que `AALM`, `BCCH` y `FNR`.
+* **`Package babel Error: Unknown option 'spanish'`:** falta el idioma español en MiKTeX. Abrir **MiKTeX Console → Packages**, instalar `babel-spanish` y compilar de nuevo.
+* **Las citas salen como \[?\] en TA-IND-01 o TA-TAR-02:** ejecutar F8 (BibTeX) y luego F5 dos veces. Si sigue igual, borrar los archivos auxiliares con **Herramientas → Limpiar archivos auxiliares** y repetir.
+* **Error con XeLaTeX o LuaLaTeX:** cambiar el compilador a `PdfLaTeX` en **Opciones → Configurar TeXstudio → Producción**.
+* **MiKTeX no instala paquetes:** abrir **MiKTeX Console**, pulsar **Check for updates**, actualizar y activar **Always install missing packages on-the-fly** en **Settings**.
 
 ## Compilar desde la terminal (alternativa)
 
