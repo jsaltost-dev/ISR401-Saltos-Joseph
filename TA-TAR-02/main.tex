@@ -550,15 +550,46 @@ El puntaje de cada requisito es la suma de los puntos de los cinco perfiles, y e
 	
 	\subsection*{7.1. Requisitos seleccionados para la primera versión}
 	
-	% Lista priorizada final.
+	{\footnotesize\renewcommand{\arraystretch}{1.0}\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+		\begin{longtable}{@{}cllcr@{}}
+			\caption{Lista final de la versión 1}\label{tab:v1}\\
+			\toprule
+			Orden & ID & Contenido & MoSCoW & Votos\\
+			\midrule
+			\endfirsthead
+			\toprule Orden & ID & Contenido & MoSCoW & Votos\\ \midrule \endhead
+			\bottomrule \endlastfoot
+			1 & RF-06 & Catálogo de servicios & M & 31\\
+			2 & RC-4 & Autenticación y roles & M & 13\\
+			3 & RC-5 & Consentimiento y eliminación de datos & M & 12\\
+			4 & RF-01 & Reserva en línea & M & 74\\
+			5 & RF-02 & Agenda del profesional & M & 40\\
+			6 & RF-05 & Cola sin cita & M & 48\\
+			7 & RF-07 & Registro de cobros & M & 40\\
+			8 & RF-08 & Cierre de caja & M & 29\\
+			9 & RC-6 & Respaldo y restauración & M & 8\\
+			10 & RC-3 & Usabilidad de la reserva & M & 17\\
+			11 & RF-04 & Recordatorio & S & 35\\
+			12 & RF-03 & Cancelación y reprogramación & S & 34\\
+			13 & RF-09 & Comisiones & S & 25\\
+			14 & RC-1 & Tiempo de respuesta & S & 17\\
+			15 & RC-2 & Disponibilidad & S & 16\\
+			16 & RC-8 & Compatibilidad móvil & S & 4\\
+		\end{longtable}
+	}
 	
 	\subsection*{7.2. Requisitos excluidos de la primera versión}
 	
-	% Justificación de los requisitos excluidos.
+	\begin{itemize}
+		\item \textbf{RF-10, historial (C, 22 puntos, atractivo).} Es el primer candidato si sobra capacidad. Mientras tanto, la estilista puede seguir con sus notas en papel. Riesgo: repetir mal una fórmula de color.
+		\item \textbf{RF-11, inventario (C, 12 puntos, 8 PH).} La venta de productos es secundaria y un conteo manual semanal basta al inicio.
+		\item \textbf{RF-12, fidelidad (W, 16 puntos, indiferente).} No resuelve ningún problema operativo y cuesta 8 PH. Conviene reconsiderarlo cuando haya datos de recurrencia.
+		\item \textbf{RC-7, sin Internet (C, 7 puntos, 13 PH).} Es el más costoso. Se cubre con un procedimiento de contingencia: anotar cola y cobros en una hoja y registrarlos al volver la conexión. Si el local sufre cortes frecuentes, este requisito debe subir de prioridad.
+	\end{itemize}
 	
 	\subsection*{7.3. Justificación de la propuesta}
 	
-	% Fundamentación de la decisión final.
+	La regla fue incluir todos los \emph{Must} y \emph{Should} y aplazar los \emph{Could} y \emph{Won't}. El orden sigue las dependencias y luego los votos. La versión 1 suma 65 de 97 PH (67{,}0\,\%). Si la capacidad se redujera, los \emph{Should} pueden aplazarse sin perder el núcleo del sistema. La prioridad considera valor y costo, no solo popularidad \cite{karlsson1997}.
 	
 	\section*{Conclusiones}
 	
