@@ -253,19 +253,81 @@
 	
 	\subsection*{3.1. Fundamentación de la técnica}
 	
-	% Explicación de MoSCoW.
+	Los recursos de una primera versión son limitados, así que hay que decidir qué se entrega antes. Esa decisión debe poder rastrearse hasta las partes interesadas y considerar tanto el valor como el costo \cite{karlsson1997,berander2005}.
+	
+	MoSCoW separa los requisitos en \emph{Must} (sin ellos la versión no sirve), \emph{Should} (importantes, pero con alternativa temporal), \emph{Could} (deseables) y \emph{Won't} (acordado dejarlos fuera por ahora) \cite{clegg1994,babok}. El marco DSDM recomienda que los \emph{Must} no excedan el 60\,\% del esfuerzo, para conservar un margen ante imprevistos \cite{dsdm}. Su debilidad es que las categorías no ordenan los requisitos que comparten letra.
 	
 	\subsection*{3.2. Clasificación de requisitos}
 	
-	% Clasificación Must, Should, Could y Won't.
+	\begin{itemize}
+		\item \textbf{Must:} RF-01, RF-02, RF-05, RF-06, RF-07, RF-08, RC-3, RC-4, RC-5, RC-6.
+		\item \textbf{Should:} RF-03, RF-04, RF-09, RC-1, RC-2, RC-8.
+		\item \textbf{Could:} RF-10, RF-11, RC-7.
+		\item \textbf{Won't:} RF-12.
+	\end{itemize}
 	
 	\subsection*{3.3. Justificación de las prioridades}
 	
-	% Justificación individual de los requisitos.
+	{\footnotesize\renewcommand{\arraystretch}{1.0}\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+		\begin{longtable}{@{}l c c p{0.70\textwidth}@{}}
+			\caption{Categoría MoSCoW y esfuerzo en puntos de historia (PH)}\label{tab:moscow}\\
+			\toprule
+			ID & Cat. & PH & Justificación \\
+			\midrule
+			\endfirsthead
+			\toprule
+			ID & Cat. & PH & Justificación \\
+			\midrule
+			\endhead
+			\bottomrule
+			\endlastfoot
+			RF-01 & M & 8 & Sin reserva no se resuelve la gestión de turnos, núcleo del dominio. \\
+			RF-02 & M & 5 & El personal no puede atender las reservas si no las ve. \\
+			RF-03 & S & 3 & Libera franjas, aunque al inicio puede hacerse por teléfono. \\
+			RF-04 & S & 5 & Reduce inasistencias, pero la agenda funciona sin él. \\
+			RF-05 & M & 5 & En barberías se atiende mucho sin cita, así que la cola evita cruces. \\
+			RF-06 & M & 3 & Reserva y cobro dependen del catálogo. \\
+			RF-07 & M & 5 & Sin registro de cobros no existe control de caja. \\
+			RF-08 & M & 5 & Es el control mínimo contra faltantes. \\
+			RF-09 & S & 5 & Ahorra trabajo, pero admite hoja de cálculo temporalmente. \\
+			RF-10 & C & 3 & Mejora la atención, pero no bloquea la operación. \\
+			RF-11 & C & 8 & La venta de productos es secundaria frente a los servicios. \\
+			RF-12 & W & 8 & Es mercadeo y no conviene antes de estabilizar la operación. \\
+			RC-1 & S & 3 & Afecta la experiencia, con poca carga esperada. \\
+			RC-2 & S & 3 & Importante, con respaldo manual posible por pocas horas. \\
+			RC-3 & M & 3 & Si reservar es difícil, el cliente volverá a llamar. \\
+			RC-4 & M & 5 & Protege el dinero y permite saber quién cobró. \\
+			RC-5 & M & 3 & Es una obligación de la normativa de protección de datos. \\
+			RC-6 & M & 2 & Perder caja y agenda sería irrecuperable. \\
+			RC-7 & C & 13 & Valioso ante cortes, pero el más costoso de construir. \\
+			RC-8 & S & 2 & Los clientes reservan desde el teléfono. \\
+		\end{longtable}
+	}
 	
 	\subsection*{3.4. Estimación del esfuerzo}
 	
-	% Verificación del límite del 60 % para Must.
+		El esfuerzo se estimó en puntos de historia (PH) con la serie 2, 3, 5, 8 y 13, como juicio relativo del analista.
+	{\footnotesize\renewcommand{\arraystretch}{1.0}\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+		\begin{longtable}{@{}crrr@{}}
+			\caption{Distribución del esfuerzo}\label{tab:esf}\\
+			\toprule
+			Categoría & Requisitos & PH & Esfuerzo \\
+			\midrule
+			\endfirsthead
+			\toprule
+			Categoría & Requisitos & PH & Esfuerzo \\
+			\midrule
+			\endhead
+			\bottomrule
+			\endlastfoot
+			M & 10 & 44 & 45{,}4\,\% \\
+			S & 6 & 21 & 21{,}6\,\% \\
+			C & 3 & 24 & 24{,}7\,\% \\
+			W & 1 & 8 & 8{,}2\,\% \\
+			\textbf{Total} & 20 & 97 & 100{,}0\,\% \\
+		\end{longtable}
+	}
+	El grupo \emph{Must} usa el 45{,}4\,\% del esfuerzo, por debajo del límite de 60\,\%.
 	
 	\section*{4. Priorización mediante el modelo Kano}
 	
