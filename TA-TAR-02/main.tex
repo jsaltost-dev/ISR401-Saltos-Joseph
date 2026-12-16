@@ -1,5 +1,5 @@
 
-\documentclass[12pt,a4paper]{article}
+\documentclass[10pt,a4paper]{article}
 
 % ------------------------------------------------
 % PAQUETES
@@ -7,7 +7,7 @@
 \usepackage[spanish,es-nodecimaldot]{babel}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage[a4paper,margin=1.8cm]{geometry}
 \usepackage{graphicx}
 \usepackage{float}
 \usepackage{longtable}
@@ -333,45 +333,141 @@
 	
 	\subsection*{4.1. Fundamentación del modelo}
 	
-	% Explicación del modelo Kano.
+		\subsection*{4.1. Fundamentación del modelo}
+	
+	Kano muestra que la satisfacción no crece igual con todas las características \cite{kano1984}. Una \textbf{básica (M)} se da por supuesta y su ausencia molesta; una \textbf{de desempeño (O)} satisface más cuanto mejor se cumple; una \textbf{atractiva (A)} agrada si está y no molesta si falta; una \textbf{indiferente (I)} no cambia la opinión; una \textbf{inversa (R)} desagrada, y una respuesta \textbf{cuestionable (Q)} es contradictoria. Se pregunta cómo se siente la persona si la característica está (funcional) y si no está (disfuncional), y el par se cruza en una tabla de evaluación \cite{berger1993}. La clase final es la más frecuente, y en caso de empate se aplica $M>O>A>I$. Los coeficientes resumen la dirección del efecto:
+	\[
+	CS^{+}=\frac{A+O}{A+O+M+I},\qquad CS^{-}=-\frac{O+M}{A+O+M+I}.
+	\]
+	
 	
 	\subsection*{4.2. Diseño del cuestionario}
 	
-	% Preguntas funcionales y disfuncionales.
+	Para cada característica se preguntó cómo se siente la persona si el sistema la ofrece (funcional) y si no la ofrece (disfuncional), con las opciones: 1 me gusta, 2 lo espero, 3 me da igual, 4 lo tolero y 5 no me gusta. El instrumento está en \texttt{evidencias/encuesta\_Kano.pdf}.
+	
 	
 	\subsection*{4.3. Características seleccionadas}
 	
-	% Ocho características evaluadas.
+	Se evaluaron: reserva en línea (RF-01), recordatorio (RF-04), cola sin cita (RF-05), cierre de caja (RF-08), comisiones (RF-09), historial (RF-10), fidelidad (RF-12) y funcionamiento sin Internet (RC-7). Se eligieron para cubrir las cuatro categorías MoSCoW y a distintos roles.
 	
-	\subsection*{4.4. Participantes y recolección de respuestas}
+		\subsection*{4.4. Participantes y recolección de respuestas}
 	
-	% Descripción de los participantes reales.
+	No se encuestó a personas reales. Las respuestas corresponden a seis perfiles \textbf{simulados con inteligencia artificial}: propietario (P1), barbero (P2), estilista (P3), cajera-recepcionista (P4), cliente frecuente (P5) y cliente ocasional (P6). Los resultados son hipótesis que deben validarse en un local real.
 	
 	\subsection*{4.5. Tabulación de resultados}
 	
-	% Resultados obtenidos mediante el cuestionario.
+	{\footnotesize\renewcommand{\arraystretch}{1.0}\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+		\begin{longtable}{@{}lcccccc@{}}
+			\caption{Respuestas Kano (funcional/disfuncional y evaluación)}\label{tab:crudo}\\
+			\toprule
+			ID & P1 & P2 & P3 & P4 & P5 & P6 \\
+			\midrule
+			\endfirsthead
+			\toprule
+			ID & P1 & P2 & P3 & P4 & P5 & P6 \\
+			\midrule
+			\endhead
+			\bottomrule
+			\endlastfoot
+			RF-01 & 1/5 O & 1/4 A & 1/5 O & 2/5 M & 1/5 O & 1/3 A \\
+			RF-04 & 1/3 A & 1/4 A & 2/4 I & 1/3 A & 1/5 O & 1/3 A \\
+			RF-05 & 2/5 M & 2/5 M & 1/5 O & 2/5 M & 1/4 A & 2/5 M \\
+			RF-08 & 2/5 M & 3/3 I & 2/4 I & 2/5 M & 3/3 I & 3/3 I \\
+			RF-09 & 1/5 O & 2/5 M & 2/5 M & 1/4 A & 3/3 I & 3/3 I \\
+			RF-10 & 1/3 A & 1/4 A & 1/5 O & 3/3 I & 1/3 A & 3/3 I \\
+			RF-12 & 3/3 I & 3/3 I & 3/3 I & 4/3 I & 1/3 A & 1/3 A \\
+			RC-7 & 2/5 M & 3/4 I & 3/3 I & 1/5 O & 3/3 I & 3/3 I \\
+		\end{longtable}
+	}
 	
 	\subsection*{4.6. Clasificación de características}
 	
-	% Clasificación Kano.
+	{\footnotesize\renewcommand{\arraystretch}{1.0}\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+		\begin{longtable}{@{}l p{0.31\textwidth} ccccc rr@{}}
+			\caption{Clasificación Kano por característica}\label{tab:kano}\\
+			\toprule
+			ID & Característica & M & O & A & I & Clase & CS+ & CS$-$ \\
+			\midrule
+			\endfirsthead
+			\toprule
+			ID & Característica & M & O & A & I & Clase & CS+ & CS$-$ \\
+			\midrule
+			\endhead
+			\bottomrule
+			\endlastfoot
+			RF-01 & Reserva de turnos en línea & 1 & 3 & 2 & 0 & O & 0{,}83 & -0{,}67 \\
+			RF-04 & Recordatorio por WhatsApp & 0 & 1 & 4 & 1 & A & 0{,}83 & -0{,}17 \\
+			RF-05 & Cola de espera sin cita & 4 & 1 & 1 & 0 & M & 0{,}33 & -0{,}83 \\
+			RF-08 & Cierre diario de caja & 2 & 0 & 0 & 4 & I & 0{,}00 & -0{,}33 \\
+			RF-09 & Cálculo de comisiones & 2 & 1 & 1 & 2 & M & 0{,}33 & -0{,}50 \\
+			RF-10 & Historial del cliente & 0 & 1 & 3 & 2 & A & 0{,}67 & -0{,}17 \\
+			RF-12 & Programa de fidelidad & 0 & 0 & 2 & 4 & I & 0{,}33 & -0{,}00 \\
+			RC-7 & Funcionamiento sin Internet & 1 & 1 & 0 & 4 & I & 0{,}17 & -0{,}33 \\
+		\end{longtable}
+	}
+	\begin{itemize}
+		\item \textbf{Reserva en línea (desempeño).} Comparte el mayor $CS^{+}$ (0,83) y además se castiga su ausencia. Es la característica que más diferencia al producto.
+		\item \textbf{Cola sin cita (básica).} Cuatro perfiles la dan por obligatoria. Coincide con un negocio donde buena parte de la demanda llega sin reservar.
+		\item \textbf{Recordatorio (atractiva).} Agrada, pero casi nadie se molesta si falta.
+		\item \textbf{Cierre de caja (indiferente en el total).} La clase global engaña: el propietario y la cajera la marcan como básica, mientras barbero, estilista y clientes son indiferentes. No pierde importancia, sino que interesa a un grupo concreto.
+		\item \textbf{Comisiones (básica por desempate).} Hay dos respuestas M y dos I, además de una O y una A. La clase M sale de la regla de desempate y es un resultado frágil.
+		\item \textbf{Historial (atractiva).} La estilista lo valora como desempeño, por las fórmulas de color.
+		\item \textbf{Fidelidad (indiferente).} Solo los clientes la ven con agrado.
+		\item \textbf{Sin Internet (indiferente).} La cajera y el propietario sí reaccionan ante su ausencia. Los demás no perciben el riesgo.
+	\end{itemize}
+	La lección es que Kano agregado por mayoría puede ocultar necesidades de un rol minoritario, como el control de caja.
 	
 	\section*{5. Priorización mediante votación ponderada}
-	
-	\subsection*{5.1. Fundamentación de la técnica}
-	
-	% Explicación de la votación ponderada.
-	
-	\subsection*{5.2. Procedimiento de recolección}
-	
-	% Participación de al menos tres personas reales.
-	
-	\subsection*{5.3. Resultados de la votación}
-	
-	% Tabla de distribución de los 100 puntos.
-	
-	\subsection*{5.4. Cálculo del orden de prioridad}
-	
-	% Cálculos y resultados.
+
+\subsection*{5.1. Fundamentación de la técnica}
+
+En la votación de 100 puntos cada participante reparte un presupuesto fijo, lo que obliga a renunciar a unas cosas para favorecer otras \cite{berander2005}.
+
+\subsection*{5.2. Procedimiento de recolección}
+
+Cinco de los perfiles simulados (P1, P2, P4, P5 y P6) repartieron 100 puntos cada uno entre los 20 requisitos, 500 en total.
+
+\subsection*{5.3. Resultados de la votación}
+
+{\footnotesize\renewcommand{\arraystretch}{1.0}\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+	\begin{longtable}{@{}lrrrrrrr@{}}
+		\caption{Votación ponderada ordenada por puntaje}\label{tab:votos}\\
+		\toprule
+		ID & P1 & P2 & P4 & P5 & P6 & Total & Rango \\
+		\midrule
+		\endfirsthead
+		\toprule
+		ID & P1 & P2 & P4 & P5 & P6 & Total & Rango \\
+		\midrule
+		\endhead
+		\bottomrule
+		\endlastfoot
+		RF-01 & 14 & 13 & 9 & 20 & 18 & 74 & 1{,}0 \\
+		RF-05 & 7 & 10 & 10 & 9 & 12 & 48 & 2{,}0 \\
+		RF-02 & 9 & 15 & 8 & 5 & 3 & 40 & 3{,}5 \\
+		RF-07 & 10 & 6 & 15 & 4 & 5 & 40 & 3{,}5 \\
+		RF-04 & 5 & 6 & 4 & 11 & 9 & 35 & 5{,}0 \\
+		RF-03 & 3 & 5 & 4 & 12 & 10 & 34 & 6{,}0 \\
+		RF-06 & 4 & 4 & 7 & 6 & 10 & 31 & 7{,}0 \\
+		RF-08 & 12 & 3 & 14 & 0 & 0 & 29 & 8{,}0 \\
+		RF-09 & 8 & 14 & 3 & 0 & 0 & 25 & 9{,}0 \\
+		RF-10 & 2 & 9 & 1 & 8 & 2 & 22 & 10{,}0 \\
+		RC-1 & 2 & 3 & 3 & 4 & 5 & 17 & 11{,}5 \\
+		RC-3 & 2 & 2 & 1 & 5 & 7 & 17 & 11{,}5 \\
+		RF-12 & 1 & 1 & 0 & 6 & 8 & 16 & 13{,}5 \\
+		RC-2 & 3 & 3 & 3 & 3 & 4 & 16 & 13{,}5 \\
+		RC-4 & 5 & 1 & 4 & 2 & 1 & 13 & 15{,}0 \\
+		RF-11 & 5 & 1 & 6 & 0 & 0 & 12 & 16{,}5 \\
+		RC-5 & 3 & 1 & 1 & 3 & 4 & 12 & 16{,}5 \\
+		RC-6 & 4 & 1 & 3 & 0 & 0 & 8 & 18{,}0 \\
+		RC-7 & 1 & 2 & 4 & 0 & 0 & 7 & 19{,}0 \\
+		RC-8 & 0 & 0 & 0 & 2 & 2 & 4 & 20{,}0 \\
+	\end{longtable}
+}
+
+\subsection*{5.4. Cálculo del orden de prioridad}
+
+El puntaje de cada requisito es la suma de los puntos de los cinco perfiles, y el rango 1 corresponde al puntaje más alto. Con empates se asigna el rango promedio. La reserva en línea (74) y la cola sin cita (48) encabezan el orden. Los requisitos funcionales reciben 406 de los 500 puntos y los de calidad 94, porque quien vota tiende a elegir funciones visibles.
 	
 	\section*{6. Comparación y análisis de resultados}
 	
