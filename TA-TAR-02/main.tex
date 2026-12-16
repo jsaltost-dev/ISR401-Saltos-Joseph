@@ -156,19 +156,98 @@
 	
 	\subsection*{2.1. Criterios de especificación}
 	
-	% Fundamentación según ISO/IEC/IEEE 29148.
+	Un requisito bien formado expresa una sola necesidad, es inequívoco, factible y verificable, y describe qué debe lograr el sistema sin imponer el diseño \cite{iso29148}. Por eso cada requisito de este trabajo tiene un identificador, el verbo \emph{deberá} y una forma de verificación. Los requisitos de calidad llevan además una magnitud medible; sus categorías se apoyan en el modelo de calidad de producto de ISO/IEC 25010 \cite{iso25010}.
 	
-	\subsection*{2.2. Requisitos funcionales}
+		\subsection*{2.2. Requisitos funcionales}
 	
-	% Mínimo 12 requisitos funcionales.
+	{\footnotesize\renewcommand{\arraystretch}{1.0}\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+		\begin{longtable}{@{}l p{0.56\textwidth} p{0.30\textwidth}@{}}
+			\caption{Requisitos funcionales}\label{tab:rf}\\
+			\toprule
+			ID & Requisito & Verificación \\
+			\midrule
+			\endfirsthead
+			\toprule
+			ID & Requisito & Verificación \\
+			\midrule
+			\endhead
+			\bottomrule
+			\endlastfoot
+			RF-01 & El sistema deberá permitir al cliente reservar un turno en línea eligiendo servicio, profesional y una franja horaria libre. & Prueba: la franja reservada deja de ofrecerse. \\
+			RF-02 & El sistema deberá mostrar a cada profesional su agenda del día ordenada por hora, con cliente, servicio y estado del turno. & Prueba: comparar la agenda con los turnos registrados. \\
+			RF-03 & El sistema deberá permitir al cliente cancelar o reprogramar su turno hasta 2 horas antes de la hora reservada. & Prueba: casos a 3 h (acepta) y a 1 h (rechaza). \\
+			RF-04 & El sistema deberá enviar al cliente un recordatorio por WhatsApp 24 horas antes del turno, si el cliente lo autorizó. & Prueba: registro de envíos en un entorno controlado. \\
+			RF-05 & El sistema deberá registrar a clientes sin cita en una cola de espera y mostrar el tiempo estimado de atención. & Prueba: ingresar tres clientes y revisar orden y estimación. \\
+			RF-06 & El sistema deberá permitir al propietario crear, editar y desactivar servicios con su precio y duración. & Prueba: alta, cambio de precio y desactivación. \\
+			RF-07 & El sistema deberá registrar el cobro de cada atención indicando servicios, profesional, valor y forma de pago (efectivo o transferencia). & Prueba: registrar un cobro por cada forma de pago. \\
+			RF-08 & El sistema deberá generar el cierre diario de caja comparando el efectivo esperado con el efectivo contado que ingrese el cajero. & Prueba: ingresar un faltante conocido y verificar la diferencia. \\
+			RF-09 & El sistema deberá calcular la comisión de cada profesional por un rango de fechas según el porcentaje configurado por servicio. & Prueba: contrastar con un cálculo manual. \\
+			RF-10 & El sistema deberá conservar por cliente el historial de servicios y las notas de corte o de fórmula de color. & Inspección de la ficha tras dos atenciones. \\
+			RF-11 & El sistema deberá descontar del inventario cada producto vendido y alertar cuando su existencia sea menor o igual al mínimo definido. & Prueba: vender hasta alcanzar el mínimo. \\
+			RF-12 & El sistema deberá acumular un punto por cada atención pagada y canjear un servicio gratuito al completar 10 puntos. & Prueba: acumular y canjear 10 puntos. \\
+		\end{longtable}
+	}
 	
 	\subsection*{2.3. Requisitos de calidad}
 	
-	% Mínimo 8 requisitos cuantificados.
+	Las cifras son objetivos propuestos para un local pequeño y deben acordarse con el propietario.
+	{\footnotesize\renewcommand{\arraystretch}{1.0}\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+		\begin{longtable}{@{}l p{0.56\textwidth} p{0.30\textwidth}@{}}
+			\caption{Requisitos de calidad}\label{tab:rc}\\
+			\toprule
+			ID & Requisito & Verificación \\
+			\midrule
+			\endfirsthead
+			\toprule
+			ID & Requisito & Verificación \\
+			\midrule
+			\endhead
+			\bottomrule
+			\endlastfoot
+			RC-1 & El sistema deberá mostrar las franjas disponibles en 2 segundos o menos en el 95 \% de las consultas, con 20 usuarios concurrentes. & Prueba de carga con 20 usuarios virtuales. \\
+			RC-2 & El sistema deberá tener una disponibilidad mensual de al menos 99,0 \% dentro del horario de atención del local. & Monitoreo mensual del servicio. \\
+			RC-3 & Al menos 4 de 5 clientes nuevos deberán completar una reserva en 2 minutos o menos sin recibir ayuda. & Prueba de usabilidad con 5 personas. \\
+			RC-4 & El sistema deberá exigir autenticación con rol para el 100 \% de las operaciones de caja y bloquear la cuenta 15 minutos tras 5 intentos fallidos. & Prueba de accesos por rol y de bloqueo. \\
+			RC-5 & El sistema deberá registrar el consentimiento del 100 \% de los clientes antes de guardar sus datos y permitir eliminarlos en un máximo de 15 días desde la solicitud. & Auditoría de registros y prueba de eliminación. \\
+			RC-6 & El sistema deberá respaldar los datos cada 24 horas y restaurarlos en 4 horas o menos (RPO 24 h, RTO 4 h). & Simulacro de restauración. \\
+			RC-7 & El sistema deberá permitir registrar cola y cobros sin Internet y sincronizarlos en 5 minutos o menos tras recuperar la conexión. & Prueba de desconexión y reconexión. \\
+			RC-8 & El sistema deberá ejecutar el 100 \% de sus funciones en las dos últimas versiones de Chrome y Safari, en pantallas desde 360 px de ancho. & Prueba en la matriz de navegadores. \\
+		\end{longtable}
+	}
 	
 	\subsection*{2.4. Matriz general de requisitos}
 	
-	% Tabla de los 20 requisitos.
+		{\footnotesize\renewcommand{\arraystretch}{1.0}\setlength{\LTpre}{4pt}\setlength{\LTpost}{4pt}
+		\begin{longtable}{@{}llccc@{}}
+			\caption{Matriz general de requisitos}\\
+			\toprule
+			ID & Tipo & MoSCoW & PH & Versión 1\\
+			\midrule
+			\endhead
+			\bottomrule
+			\endlastfoot
+			RF-01 & Funcional & M & 8 & Sí\\
+			RF-02 & Funcional & M & 5 & Sí\\
+			RF-03 & Funcional & S & 3 & Sí\\
+			RF-04 & Funcional & S & 5 & Sí\\
+			RF-05 & Funcional & M & 5 & Sí\\
+			RF-06 & Funcional & M & 3 & Sí\\
+			RF-07 & Funcional & M & 5 & Sí\\
+			RF-08 & Funcional & M & 5 & Sí\\
+			RF-09 & Funcional & S & 5 & Sí\\
+			RF-10 & Funcional & C & 3 & No\\
+			RF-11 & Funcional & C & 8 & No\\
+			RF-12 & Funcional & W & 8 & No\\
+			RC-1 & Calidad & S & 3 & Sí\\
+			RC-2 & Calidad & S & 3 & Sí\\
+			RC-3 & Calidad & M & 3 & Sí\\
+			RC-4 & Calidad & M & 5 & Sí\\
+			RC-5 & Calidad & M & 3 & Sí\\
+			RC-6 & Calidad & M & 2 & Sí\\
+			RC-7 & Calidad & C & 13 & No\\
+			RC-8 & Calidad & S & 2 & Sí\\
+		\end{longtable}
+	}
 	
 	\section*{3. Priorización mediante MoSCoW}
 	
