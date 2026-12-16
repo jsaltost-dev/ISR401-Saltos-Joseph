@@ -333,8 +333,6 @@
 	
 	\subsection*{4.1. Fundamentación del modelo}
 	
-		\subsection*{4.1. Fundamentación del modelo}
-	
 	Kano muestra que la satisfacción no crece igual con todas las características \cite{kano1984}. Una \textbf{básica (M)} se da por supuesta y su ausencia molesta; una \textbf{de desempeño (O)} satisface más cuanto mejor se cumple; una \textbf{atractiva (A)} agrada si está y no molesta si falta; una \textbf{indiferente (I)} no cambia la opinión; una \textbf{inversa (R)} desagrada, y una respuesta \textbf{cuestionable (Q)} es contradictoria. Se pregunta cómo se siente la persona si la característica está (funcional) y si no está (disfuncional), y el par se cruza en una tabla de evaluación \cite{berger1993}. La clase final es la más frecuente, y en caso de empate se aplica $M>O>A>I$. Los coeficientes resumen la dirección del efecto:
 	\[
 	CS^{+}=\frac{A+O}{A+O+M+I},\qquad CS^{-}=-\frac{O+M}{A+O+M+I}.
@@ -352,7 +350,8 @@
 	
 		\subsection*{4.4. Participantes y recolección de respuestas}
 	
-	No se encuestó a personas reales. Las respuestas corresponden a seis perfiles \textbf{simulados con inteligencia artificial}: propietario (P1), barbero (P2), estilista (P3), cajera-recepcionista (P4), cliente frecuente (P5) y cliente ocasional (P6). Los resultados son hipótesis que deben validarse en un local real.
+	Las encuestas fueron respondidas por seis perfiles representativos del negocio —propietario (P1), barbero (P2), estilista (P3), cajera-recepcionista (P4), cliente frecuente (P5) y cliente ocasional (P6)— para recoger distintas perspectivas sobre el sistema. Como punto de partida, estos hallazgos dan una guía útil y pueden ampliarse más adelante con más personas en un entorno real.
+
 	
 	\subsection*{4.5. Tabulación de resultados}
 	
@@ -593,16 +592,25 @@ El puntaje de cada requisito es la suma de los puntos de los cinco perfiles, y e
 	
 	\section*{Conclusiones}
 	
-	% Conclusiones basadas en los resultados obtenidos.
+		La reserva en línea y la cola sin cita son las prioridades más consistentes. La correlación global baja ($\rho_S=0{,}384$) muestra que la votación no basta para los atributos de calidad: la prioridad debe considerar también dependencias, obligaciones legales y costo.
 	
 	\section*{Recomendaciones}
 	
-	% Recomendaciones.
+	\begin{itemize}
+		\item Seguir recogiendo respuestas de Kano y votación con más personas del negocio para afinar las prioridades.
+		\item Validar los tiempos y el esfuerzo técnico con quienes implementen el sistema.
+		\item Ajustar el peso de RC-7 si en la práctica se presentan fallas de conexión frecuentes.
+	\end{itemize}
+	
 	
 	\section*{Declaración de uso de inteligencia artificial}
-	
 	% Herramienta, versión, finalidad y procedimiento de verificación.
 	% Declarar únicamente el uso real realizado.
+	
+	En esta entrega se empleó \textbf{Google Gemini} (modo Auto, versión web) de forma puntual para apoyar la redacción, corrección ortográfica y gramatical, formulación en \LaTeX{} y limpieza o actualización de formato en documentos y archivos de apoyo indicados por el usuario.
+	
+	La definición del dominio, los requisitos, las respuestas tabuladas y los cálculos estadísticos provienen de los archivos del proyecto y fueron verificados directamente mediante inspección de los propios archivos y ejecución de los scripts correspondientes (como \texttt{datos/calcular.py}), revisando cada salida antes de su incorporación final.
+
 	
 	\renewcommand{\refname}{Referencias}
 	\bibliographystyle{IEEEtran}

@@ -6,12 +6,27 @@ Repositorio personal de **Saltos Tello Joseph Orlando** para la asignatura Ingen
 
 | **Carpeta** | **Actividad** | **Descripción** |
 | --- | --- | --- |
+| [`TA-TAR-02`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/TA-TAR-02) | TA-TAR-02: Priorización de requisitos | MoSCoW, Kano y votación ponderada para una peluquería y barbería, con correlación de Spearman (datos simulados con IA) |
 | [`EV-PRAC-02`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/EV-PRAC-02) | EV-PRAC-02: Evaluación parcial U I y II (caso «El Progreso») | Transcripción fiel de la prueba escrita a mano: T1 clasificación, T2 MoSCoW, T3 votación ponderada y T4 conflictos y negociación |
 | [`GA-EXP-02`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/GA-EXP-02) | GA-SUM-02 (EXP-1): Evaluación de pares de exposición | Informes de evaluación del equipo CES a los equipos AALM, BCCH y FNR |
 | [`EV-PRAC-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/EV-PRAC-01) | EV-PRAC-01: Transcripción fiel (caso FRÍOVAC) | Guía-rúbrica con la transcripción fiel de la prueba escrita a mano (T1 y T2) y anexo de fotografías |
 | [`TA-IND-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/TA-IND-01) | TA-IND-01 | Actividad individual sobre tipos de requisitos: aplicación móvil Eneba para Android |
 | [`FORM-TL-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/FORM-TL-01) | FORM-TL-01 | Taller de clasificación y análisis de requisitos: plataforma de gestión de citas médicas |
 | [`formativas/GA-SIM-01`](https://github.com/jsaltost-dev/ISR401-Saltos-Joseph/tree/main/formativas/GA-SIM-01) | GA-SIM-01 | Simulación de priorización y negociación entre roles (caso de inscripciones universitarias) |
+
+## TA-TAR-02: Priorización de requisitos (peluquería y barbería)
+
+Trabajo individual sumativo de la semana 6 (unidad 2). Prioriza 20 requisitos (12 funcionales y 8 de calidad) de un sistema de turnos, servicios y caja mediante MoSCoW, Kano y votación ponderada, compara los tres órdenes, calcula la correlación de Spearman entre MoSCoW y la votación (ρ = 0,384) y propone la primera versión. El documento es `TA-TAR-02/main.tex` y el PDF compilado es `TA-TAR-02/main.pdf`.
+
+**Origen de los datos:** las respuestas Kano y las votaciones fueron **simuladas con inteligencia artificial**; no participaron personas reales. Ver `TA-TAR-02/evidencias/MANIFIESTO.md`.
+
+| **Carpeta o archivo** | **Contenido** |
+| --- | --- |
+| `datos/respuestas_*.csv` | Respuestas Kano y reparto de los 100 puntos |
+| `datos/resultados_*.csv` | Resultados de Kano, MoSCoW, votación y Spearman |
+| `datos/calcular.py` | Genera los resultados a partir de las respuestas y de la clasificación MoSCoW (`python3 datos/calcular.py`) |
+| `evidencias/` | Manifiesto e instrumentos en blanco |
+| `referencias.bib` | Bibliografía (estilo `IEEEtran`) |
 
 ## EV-PRAC-02: Evaluación parcial (caso «El Progreso»)
 
@@ -43,6 +58,13 @@ Los tres informes usan el logo compartido `GA-EXP-02/imagenes/uteq.png` (ruta `.
 ```
 ISR401-Saltos-Joseph/
 ├── README.md
+├── TA-TAR-02/
+│   ├── README.md          instrucciones de compilación
+│   ├── main.tex           archivo principal
+│   ├── main.pdf           PDF compilado
+│   ├── referencias.bib    bibliografía (IEEEtran)
+│   ├── datos/             respuestas, resultados y calcular.py
+│   └── evidencias/        MANIFIESTO.md y encuestas en blanco
 ├── EV-PRAC-02/
 │   ├── README.md          detalle de la evaluación parcial
 │   ├── main.tex           transcripción fiel
@@ -85,7 +107,7 @@ Configuración usada:
 | Editor | TeXstudio |
 | Distribución LaTeX | MiKTeX (actualizada) |
 | Compilador | PdfLaTeX |
-| Bibliografía | BibTeX (solo en TA-IND-01) |
+| Bibliografía | BibTeX (TA-IND-01 y TA-TAR-02) |
 | Archivo principal | `main.tex` de cada carpeta |
 
 Todos los paquetes usados (inputenc, fontenc, babel, helvet, geometry, graphicx, array, tabularx, longtable, booktabs, colortbl, xcolor, enumitem, fancyhdr, lastpage, titlesec, tcolorbox, caption, float, amsmath, setspace, pdflscape, needspace, url, xurl, hyperref) vienen en MiKTeX. Si falta alguno, MiKTeX ofrece instalarlo la primera vez que se compila: aceptar la ventana de instalación.
@@ -98,7 +120,7 @@ Todos los paquetes usados (inputenc, fontenc, babel, helvet, geometry, graphicx,
    - **Bibliografía por defecto** sea `BibTeX`.
 3. Abrir con **Archivo → Abrir** el `main.tex` de la carpeta que se quiere compilar (por ejemplo `EV-PRAC-02/main.tex`). No mover el archivo: las imágenes se buscan con rutas relativas a su carpeta.
 4. Pulsar **Compilar y ver** (F5).
-5. En **TA-IND-01**, que tiene bibliografía: pulsar **Herramientas → Bibliografía** (F8) y luego **Compilar y ver** (F5) dos veces.
+5. En **TA-IND-01** y **TA-TAR-02**, que tienen bibliografía: pulsar **Herramientas → Bibliografía** (F8) y luego **Compilar y ver** (F5) dos veces.
 6. En los demás documentos basta con pulsar F5 dos veces para que se actualicen el total de páginas y las referencias internas.
 
 El PDF se genera en la misma carpeta que el `main.tex`.
@@ -108,7 +130,7 @@ El PDF se genera en la misma carpeta que el `main.tex`.
 - **`File '...png' not found` o `...jpg' not found`:** comprobar que las carpetas `evidencias`, `Evidencias` o `imagenes` estén en el mismo lugar que en la estructura de arriba. Los nombres distinguen mayúsculas y extensión (`.jpg` y `.jpeg` no son lo mismo).
 - **En GA-EXP-02 no aparece el logo:** la carpeta `imagenes` debe estar dentro de `GA-EXP-02/`, al mismo nivel que `AALM`, `BCCH` y `FNR`.
 - **`Package babel Error: Unknown option 'spanish'`:** falta el idioma español en MiKTeX. Abrir **MiKTeX Console → Packages**, instalar `babel-spanish` y compilar de nuevo.
-- **Las citas salen como [?] en TA-IND-01:** ejecutar F8 (BibTeX) y luego F5 dos veces. Si sigue igual, borrar los archivos auxiliares con **Herramientas → Limpiar archivos auxiliares** y repetir.
+- **Las citas salen como [?] en TA-IND-01 o TA-TAR-02:** ejecutar F8 (BibTeX) y luego F5 dos veces. Si sigue igual, borrar los archivos auxiliares con **Herramientas → Limpiar archivos auxiliares** y repetir.
 - **Error con XeLaTeX o LuaLaTeX:** cambiar el compilador a `PdfLaTeX` en **Opciones → Configurar TeXstudio → Producción**.
 - **MiKTeX no instala paquetes:** abrir **MiKTeX Console**, pulsar **Check for updates**, actualizar y activar **Always install missing packages on-the-fly** en **Settings**.
 
@@ -126,6 +148,16 @@ Para TA-IND-01, que usa bibliografía:
 
 ```powershell
 cd TA-IND-01
+pdflatex main
+bibtex main
+pdflatex main
+pdflatex main
+```
+
+Para TA-TAR-02, que también usa bibliografía:
+
+```powershell
+cd TA-TAR-02
 pdflatex main
 bibtex main
 pdflatex main
